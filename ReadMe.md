@@ -1,5 +1,4 @@
 # 💫 About Me:
-# Hey, I'm Shikha! 👋<br><br>🎓 Computer Science Student  <br>💻 Exploring the world of Programming, AI & Technology.<br><br>### About Me<br>- 🌱 Currently learning Python, JavaScript, AI/ML and Data Science.<br>- 🤖 Interested in Artificial Intelligence and Prompt Engineering.<br>- 🛠️ Building projects that solve real-world problems.<br>- 💡 Love exploring new technologies and turning ideas into practical solutions.<br>- 🚀 Focused on learning, experimenting and improving every day.<br><br>### Tech Interests<br>Python • JavaScript • HTML • CSS • AI/ML • Data Science<br><br>### My Goal<br>To become a skilled developer, build meaningful technology, and never stop learning.<br><br>**Learning today. Building tomorrow.** ✨
 
 
 ## 🌐 Socials:
